@@ -67,7 +67,4 @@ export class ProductsService {
     };
   }
 }
-function InjectReository(Product: any): (target: typeof ProductsService, propertyKey: undefined, parameterIndex: 0) => void {
-  throw new Error('Function not implemented.');
-}
 
